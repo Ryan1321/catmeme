@@ -4,6 +4,7 @@ import { ChargerVsMom } from "./compositions/ChargerVsMom";
 import { ChasingHomeShort } from "./compositions/ChasingHomeShort";
 import { HernandoAndRhyzShort } from "./compositions/HernandoAndRhyzShort";
 import { LoveLifeShort } from "./compositions/LoveLifeShort";
+import { MiniMeShort } from "./compositions/MiniMeShort";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -36,6 +37,14 @@ export const RemotionRoot: React.FC = () => {
         id="HernandoAndRhyzShort"
         component={HernandoAndRhyzShort}
         durationInFrames={1200}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MiniMeShort"
+        component={MiniMeShort}
+        durationInFrames={1095}
         fps={30}
         width={1080}
         height={1920}

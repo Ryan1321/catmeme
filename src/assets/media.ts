@@ -9,6 +9,8 @@ export const STAGE_ASSETS = {
   manilaAlley: staticFile("assets/stages/manila_alley.jpg"),
   phHome: staticFile("assets/stages/ph_home.jpg"),
   manilaSunset: staticFile("assets/stages/manila_sunset.jpg"),
+  realNightOffice: staticFile("assets/stages/real_night_office.jpg"),
+  realSunsetField: staticFile("assets/stages/real_sunset_field.jpg"),
 } as const;
 
 export const PROP_ASSETS = {
@@ -27,6 +29,7 @@ export const AUDIO_ASSETS = {
   bgmChasingLetDown: staticFile("assets/audio/bgm_chasing_letdown.mp3"),
   bgmChasingHernando: staticFile("assets/audio/bgm_chasing_hernando.mp3"),
   bgmTouchOfCare: staticFile("assets/audio/bgm_touch_of_care.mp3"),
+  bgmIdea10: staticFile("assets/audio/bgm_idea10.mp3"),
   sfxHuh: staticFile("assets/audio/sfx_huh.mp3"),
   sfxBananaCry: staticFile("assets/audio/sfx_banana_cry.mp3"),
   sfxVineBoom: staticFile("assets/audio/sfx_vine_boom.mp3"),
